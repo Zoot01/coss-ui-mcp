@@ -1,0 +1,33 @@
+{
+  "name": "coss-ui-mcp",
+  "version": "0.1.0",
+  "description": "Design-context MCP server for the coss ui component system (coss.com/ui). Serves component docs, install commands, props, and design tokens to your coding agent on demand.",
+  "type": "module",
+  "bin": {
+    "coss-ui-mcp": "server.mjs"
+  },
+  "main": "server.mjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "start": "node server.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "keywords": ["mcp", "model-context-protocol", "coss-ui", "design-system", "base-ui", "tailwind", "shadcn", "ai", "context-engine"],
+  "license": "MIT",
+  "author": {
+    "name": "Zoot01",
+    "url": "https://github.com/Zoot01"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zoot01/coss-ui-mcp.git"
+  },
+  "homepage": "https://github.com/Zoot01/coss-ui-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Zoot01/coss-ui-mcp/issues"
+  },
+  "dependencies": {}
+}
